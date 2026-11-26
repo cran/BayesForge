@@ -9,10 +9,6 @@ remove_env_name(env_name = "BFR")
 \arguments{
 \item{env_name}{A character string specifying the name of the virtual environment.}
 }
-\value{
-No return value, called for side effects (removes the specified
-  Python virtual environment).
-}
 \description{
 Internal helper function to remove a virtual environment.
 }

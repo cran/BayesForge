@@ -1,7 +1,7 @@
 Package: BayesForge
 Type: Package
-Title: Bayesian Inference using 'numpyro' and 'XLA'
-Version: 0.0.1
+Title: Bayesian Inference
+Version: 0.0.2
 Authors@R: c(
     person(
       "Sebastian", "Sosa",
@@ -9,20 +9,20 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: A high-performance probabilistic programming library that aims to unify the modeling experience by providing an intuitive model-building syntax together with the flexibility of low-level abstraction coding. It also includes pre-built functions for high-level abstraction and supports hardware-accelerated computation for improved scalability, including parallelization, vectorization, and execution on CPU (Central Processing Unit), GPU (Graphics Processing Unit), or TPU (Tensor Processing Unit) using 'JAX' (Just-In-Time compiled Accelerated linear algebra) as the computational backend: Sosa (2026) <doi:10.64898/2026.01.19.700318>.
-URL: https://s-sosa.com/BF/
+Description: A high-performance probabilistic programming library that aims to unify the modeling experience by providing an intuitive model-building syntax together with the flexibility of low-level abstraction coding. It also includes pre-built functions for high-level abstraction and supports hardware-accelerated computation for improved scalability, including parallelization, vectorization, and execution on CPU, GPU, or TPU.
 Encoding: UTF-8
-Imports: reticulate, abind, methods
-SystemRequirements: Python (>= 3.6), 'bayesforge' python library.
-Depends: R (>= 3.5.0)
-Suggests: testthat (>= 3.0.0), brms, rstan
+Imports: reticulate (>= 1.45.0), abind, methods, parallel, future
+SystemRequirements: Python (>= 3.12), 'bayesforge' python library
+        (installed by setup_env()).
+Depends: R (>= 3.6.0)
+Suggests: testthat (>= 3.0.0), posterior, brms, loo, knitr, bayesplot,
+        rstantools, rstan
 Config/testthat/edition: 3
-RoxygenNote: 8.0.0
 License: GPL (>= 3)
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-06-02 07:55:20 UTC; sebastian_sosa
+Packaged: 2026-11-26 03:48:14 UTC; sosa
 Author: Sebastian Sosa [aut, cre]
 Maintainer: Sebastian Sosa <bf@s-sosa.com>
 Repository: CRAN
-Date/Publication: 2026-06-08 17:50:31 UTC
+Date/Publication: 2026-11-26 08:30:48 UTC

@@ -9,14 +9,10 @@ install_dependencies(envname = "BFR")
 \arguments{
 \item{envname}{A character string specifying the name of the virtual environment.}
 }
-\value{
-No return value, called for side effects (installs Python packages
-  into the specified virtual environment).
-}
 \description{
 Install dependencies
 }
 \details{
-Internal helper function to install dependencies for the 'BayesForge' package.
+Kept for backward compatibility; same as \code{\link[=update_BF]{update_BF()}}.
 }
 \keyword{internal}

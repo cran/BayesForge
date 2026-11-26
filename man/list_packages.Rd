@@ -9,10 +9,6 @@ list_packages(envname = "BFR")
 \arguments{
 \item{envname}{A character string specifying the name of the virtual environment.}
 }
-\value{
-A data frame with columns \code{package} and \code{version} listing
-  the Python packages installed in the specified virtual environment.
-}
 \description{
 List packages in a virtual environment
 }

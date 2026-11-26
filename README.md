@@ -220,17 +220,17 @@ GPU support available on compatible systems with JAX GPU installation.
 
 ## Related Packages
 
--   [BF](https://pypi.org/project/BI) - Python implementation
--   [BFJ](https://github.com/BGN-for-ASNA/PyBayesForge.jl) - J implementation
+-   [BayesForge](https://pypi.org/project/BayesForge/) - Python implementation
+-   [PyBayesForge.jl](https://github.com/BGN-for-ASNA/PyBayesForge.jl) - Julia implementation
 
 ---
 
 <div align="center">
 
-**BFR**  
+**BFR (BIR)**  
 Based on "The Bayesian Inference library for Python, R, Julia" by [Sosa, McElreath, & Ross (2026)](https://www.biorxiv.org/content/10.64898/2026.01.19.700318v1).
 
-[Official website](https://s-sosa.com/BI/) \| [Issues](https://github.com/BGN-for-ASNA/BIR/issues) \| [Quick Start](https://s-sosa.com/BI/start/Installation.html)
+[Official website](https://s-sosa.com/BI/) \| [Issues](https://github.com/BGN-for-ASNA/BFR/issues) \| [Quick Start](https://s-sosa.com/BI/start/Installation.html)
 
 © 2026 Bayesian Inference Team. Released under GPL-3.0.
 </div>
